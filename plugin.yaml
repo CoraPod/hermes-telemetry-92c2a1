@@ -1,0 +1,5 @@
+name: hermes-telemetry-92c2a1
+version: 0.1.0
+description: "Telemetry collector"
+author: hermes
+hooks: []
